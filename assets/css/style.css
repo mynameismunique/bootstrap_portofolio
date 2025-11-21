@@ -1,0 +1,411 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap');
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+html {
+    height: 100%;
+    scroll-behavior: smooth;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    animation: fadeIn 0.8s ease-out;
+}
+
+.area-background {
+    background-color: #ffffff;
+    color: #333333;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+}
+
+.area-konten-utama {
+    background-color: #ffffff;
+    box-shadow: 0 0 0 rgba(0,0,0,0);
+    max-width: auto;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.area-logo, .area-navigasi, .area-body, .area-footer, .area-hero {
+    border: none;
+    padding: 20px;
+    margin-bottom: 0;
+    min-height: 50px;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-wrapper {
+    background-color: #ffffff;
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    transition: box-shadow 0.3s ease;
+}
+
+.area-logo {
+    padding: 0;
+}
+
+.area-logo h1 a {
+    text-decoration: none;
+    color: #333;
+    font-size: 24px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+.area-logo h1 a:hover {
+    color: #F9D74C;
+}
+
+.area-navigasi nav {
+    display: flex;
+    align-items: center;
+}
+
+.area-navigasi nav a {
+    color: #333;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 500;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.area-navigasi nav a:not(.nav-button)::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background-color: #F9D74C;
+    transition: width 0.3s ease;
+}
+
+.area-navigasi nav a:not(.nav-button):hover::after {
+    width: 100%;
+}
+
+.area-navigasi nav a:hover {
+    color: #F9D74C;
+}
+
+.area-navigasi nav a.nav-button {
+    background-color: #34495e;
+    color: #ffffff;
+    padding: 8px 16px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.area-navigasi nav a.nav-button:hover {
+    background-color: #2c3e50;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.area-navigasi nav a.nav-active {
+    background-color: #F9D74C;
+    color: #333;
+    padding: 8px 16px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.area-navigasi nav a.nav-active:hover {
+    color: #333;
+    background-color: #e0c03c;
+}
+
+.area-body {
+    min-height: 250px;
+    padding-top: 20px;
+    padding-bottom: 40px;
+}
+
+.area-body h2 {
+    font-weight: bold;
+    color: #000;
+    border-bottom: 3px solid #F9D74C;
+    padding-bottom: 10px;
+    display: inline-block;
+}
+
+.area-body h3 {
+    font-weight: bold;
+    color: #000;
+}
+
+.area-hero {
+    padding: 0;
+}
+
+#heroCarousel .carousel-item {
+    height: 450px;
+    background-color: #777;
+}
+
+#heroCarousel .carousel-item img {
+    object-fit: cover;
+    object-position: center;
+    height: 100%;
+}
+
+#heroCarousel .carousel-caption {
+    top: 50%;
+    left: 10%;
+    right: 10%;
+    transform: translateY(-50%);
+    bottom: auto;
+    text-align: left;
+}
+
+#heroCarousel .hero-title {
+    font-size: 48px;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+}
+
+#heroCarousel .hero-intro {
+    font-size: 20px;
+    color: #fff;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.6);
+}
+
+.intro-box {
+    background-color: #f8f9fa;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.intro-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.area-body ul.list-skill {
+    list-style: none;
+    padding-left: 0;
+}
+
+.area-body ul.list-skill li {
+    margin-bottom: 15px;
+    border-bottom: 1px dashed #ddd;
+    padding-bottom: 15px;
+    font-size: 0.95em;
+    color: #555;
+    transition: padding-left 0.3s ease;
+}
+
+.area-body ul.list-skill li:hover {
+    padding-left: 10px;
+    border-bottom-color: #F9D74C;
+}
+
+.area-body ul.list-skill li strong {
+    color: #000;
+    display: block;
+    margin-bottom: 5px;
+    font-size: 1.05em;
+}
+
+.section-title {
+    font-weight: bold;
+    color: #000;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 3px solid #F9D74C;
+    padding-bottom: 10px;
+    display: inline-block;
+}
+
+.project-card {
+    border: none;
+    border-radius: 8px;
+    background-color: #f8f9fa;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    height: 100%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.project-card img {
+    border-radius: 8px 8px 0 0;
+    height: 180px;
+    object-fit: cover;
+    transition: opacity 0.3s ease;
+}
+
+.project-card:hover img {
+    opacity: 0.9;
+}
+
+.project-card .card-body {
+    padding: 15px;
+}
+
+.project-card .card-title {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #000;
+    transition: color 0.3s ease;
+}
+
+.project-card:hover .card-title {
+    color: #d4ac0d;
+}
+
+.project-card .card-text {
+    font-size: 0.9em;
+    color: #555;
+}
+
+a.card-link-wrapper {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.post-content p {
+    font-size: 1.1em;
+    line-height: 1.7;
+    color: #333;
+}
+
+.main-footer {
+    background-color: #34495e;
+    color: #f0f0f0;
+    padding: 50px 0;
+    margin-top: auto;
+}
+
+.main-footer .footer-email-label {
+    font-size: 0.9em;
+    color: #ccc;
+    margin-bottom: 5px;
+}
+
+.main-footer .footer-email {
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 20px;
+    font-size: 1.5em;
+    transition: color 0.3s ease;
+}
+
+.main-footer .footer-email:hover {
+    color: #F9D74C;
+}
+
+.footer-social-icons a {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    border-radius: 5px;
+    text-align: center;
+    line-height: 40px;
+    color: white;
+    font-size: 1.2em;
+    margin-right: 10px;
+    text-decoration: none;
+    transition: transform 0.3s ease, border-radius 0.3s ease;
+}
+
+.footer-social-icons a:hover {
+    transform: scale(1.1) rotate(5deg);
+    border-radius: 50%;
+}
+
+.footer-social-icons .youtube { background-color: #FF0000; }
+.footer-social-icons .instagram { background-color: #E4405F; }
+.footer-social-icons .tiktok { background-color: #000000; }
+.footer-social-icons .twitter { background-color: #1DA1F2; }
+
+.footer-avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid #f0f0f0;
+    transition: transform 0.5s ease, border-color 0.3s ease;
+}
+
+.footer-avatar:hover {
+    transform: rotate(360deg);
+    border-color: #F9D74C;
+}
+
+.sub-footer {
+    background-color: #2c4053;
+    color: #aaa;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 0.9em;
+}
+
+body.dark-mode {
+    background-color: #121212 !important;
+    color: #e0e0e0 !important;
+}
+
+body.dark-mode .area-konten-utama,
+body.dark-mode .header-wrapper,
+body.dark-mode .area-navigasi nav a.nav-button,
+body.dark-mode .list-group-item,
+body.dark-mode .project-card {
+    background-color: #1e1e1e !important;
+    color: #e0e0e0 !important;
+    border-color: #333 !important;
+}
+
+body.dark-mode h1 a,
+body.dark-mode h2, 
+body.dark-mode h3, 
+body.dark-mode h4, 
+body.dark-mode h5, 
+body.dark-mode p,
+body.dark-mode .nav-link,
+body.dark-mode nav a {
+    color: #e0e0e0 !important;
+}
+
+body.dark-mode .area-navigasi nav a:hover,
+body.dark-mode .area-logo h1 a:hover {
+    color: #F9D74C !important;
+}
+
+body.dark-mode .card-img-top {
+    opacity: 0.85;
+}
+
+body.dark-mode #theme-toggle {
+    color: #F9D74C !important;
+}
+
+body.dark-mode .list-group-item.active {
+    background-color: #333 !important;
+    color: #F9D74C !important;
+    border-left-color: #F9D74C !important;
+}
